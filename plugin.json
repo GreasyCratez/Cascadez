@@ -1,0 +1,29 @@
+{
+  "name": "Cascadez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Cscz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "CASCADEZ",
+  "knobs": [
+    { "parameter": 5, "label": "Decay" },
+    { "parameter": 4, "label": "Sag" },
+    { "parameter": 3, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 6, "label": "Drive" },
+    { "parameter": 7, "label": "Level" },
+    { "parameter": 1, "label": "Mode" }
+  ],
+  "file32": "VST/cascadez-arm32.so",
+  "file64": "VST/cascadez-arm64.so",
+  "description": "Reverb into a sagging fuzz",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}

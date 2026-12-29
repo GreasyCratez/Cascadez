@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "cascadez",
+  "kind": "effect",
+  "style": "reverb",
+  "family": "Verb",
+  "tags": [
+    "fuzz",
+    "lo-fi",
+    "ambient",
+    "spring",
+    "pedal-style",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "reverb",
+    "distortion",
+    "stereo"
+  ],
+  "vst3": "Fx|Reverb"
+}
